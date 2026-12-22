@@ -1,4 +1,5 @@
 # StudentPulse AI 🎓
+Name - Dhruv Rastogi
 > **Evidence-Based Career Competency & Skill Intelligence for College Students**
 
 StudentPulse AI helps college students understand their academic coursework, technical skills, project contributions, interview readiness, and career goals in one unified, credible platform.
